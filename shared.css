@@ -1,5 +1,4 @@
-/* Icons inside tab headers only. Library/grid cover badges are untouched. */
-.gamepadtabbedpage_Tab_3eEbS svg,
-[role="tab"] svg {
+/* Icons inside page tab headers only. Library/grid cover badges are untouched. */
+.gamepadtabbedpage_Tab_3eEbS svg {
   display: none !important;
 }
