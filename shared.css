@@ -1,4 +1,5 @@
-/* Icons inside page tab headers only. Library/grid cover badges are untouched. */
-.gamepadtabbedpage_Tab_3eEbS svg {
+/* Only tab icons inside a game's details page. */
+.appdetails_ScrollContainer_2l416 .gamepadtabbedpage_Tab_3eEbS svg,
+.appdetailsoverview_Container_27RcN .gamepadtabbedpage_Tab_3eEbS svg {
   display: none !important;
 }

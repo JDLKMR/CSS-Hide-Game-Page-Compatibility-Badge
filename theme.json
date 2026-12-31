@@ -1,7 +1,7 @@
 {
   "name": "Hide Game Page Compatibility Badge",
   "author": "JD",
-  "version": "v1.0",
+  "version": "v1.0.0",
   "description": "Hides the Deck compatibility badge in the Game Info tab on game pages.",
   "target": "Tweak",
   "manifest_version": 8,
